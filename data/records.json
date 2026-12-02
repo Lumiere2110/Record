@@ -891,6 +891,11 @@
           "date": "2026-11-13",
           "summary": "作品一覧に「ゲームハブ」のカード（17番目）を追加",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-02",
+          "summary": "Lumiere Launcher のダウンロードページ（download.html）を追加し、全ページのメニューに Download、Works にカードを追加。",
+          "source": "Claude Code"
         }
       ]
     },
@@ -2656,6 +2661,78 @@
         {
           "date": "2026-11-13",
           "summary": "チュートリアルを追加：はじめて遊ぶときの画面の案内ツアー（各場所を光らせて説明、「遊び方」から再表示）と、段階ごとにやることを示して終わると ✓ がつく「次にやること」パネル",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-02",
+          "summary": "Lumiere Launcher から入れられるよう、Actions でビルド結果を build ブランチにも公開するようにした。",
+          "source": "Claude Code"
+        }
+      ]
+    },
+    {
+      "id": "launcher",
+      "name": "Lumiere Launcher",
+      "type": "repo",
+      "category": "アプリ",
+      "status": "active",
+      "purpose": "今まで作ったサイトを、ゲームランチャーのようにダウンロード・アップデートして遊べる Windows アプリ。アカウントはなく、初回にパスコードを決めて自分専用の部屋に入る（データはこのPCだけに保存）。",
+      "tags": [
+        "Electron",
+        "Windows",
+        "ランチャー",
+        "自動アップデート"
+      ],
+      "created": "2026-12-02",
+      "links": {
+        "repo": "https://github.com/Lumiere2110/launcher",
+        "site": "https://lumiere2110.github.io/my_web/download.html",
+        "path": "Desktop自作modmodリポジトリlauncher"
+      },
+      "code": {
+        "languages": [
+          {
+            "name": "JavaScript",
+            "pct": 79.8
+          },
+          {
+            "name": "CSS",
+            "pct": 17.4
+          },
+          {
+            "name": "HTML",
+            "pct": 2.6
+          }
+        ],
+        "summary": "Electron 製。catalog.json に並べたサイトを GitHub の zip から取り込み、lumi://<id>/ という専用アドレスで開く。更新はコミットフィード（.atom）で確認し、本体は electron-updater で自動更新。",
+        "basis": "ローカルのソースから集計",
+        "files": [
+          {
+            "path": "main.js",
+            "desc": "メイン処理（パスコード・ダウンロード/展開・更新チェック・lumi:// 配信・自動アップデート）"
+          },
+          {
+            "path": "preload.js",
+            "desc": "画面とメイン処理をつなぐ窓口"
+          },
+          {
+            "path": "renderer/",
+            "desc": "画面（入口・マイルーム・すべてのアプリ・詳細・設定）"
+          },
+          {
+            "path": "catalog.json",
+            "desc": "ランチャーに並ぶアプリの一覧（ここに足すと自動で増える）"
+          },
+          {
+            "path": "test/selftest.js",
+            "desc": "画面を自動操作するテスト（開発時のみ）"
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2026-12-02",
+          "summary": "v1.0.0 を作成・公開。パスコードで入る部屋、16サイトのダウンロード/アップデート/削除、更新内容の表示、ランチャー本体の自動アップデート。インストーラーを GitHub Releases に公開。",
           "source": "Claude Code"
         }
       ]
