@@ -896,6 +896,11 @@
           "date": "2026-12-02",
           "summary": "Lumiere Launcher のダウンロードページ（download.html）を追加し、全ページのメニューに Download、Works にカードを追加。",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-02",
+          "summary": "作品一覧（works.html）にカレンダーのカードを追加",
+          "source": "Claude Code"
         }
       ]
     },
@@ -2733,6 +2738,68 @@
         {
           "date": "2026-12-02",
           "summary": "v1.0.0 を作成・公開。パスコードで入る部屋、16サイトのダウンロード/アップデート/削除、更新内容の表示、ランチャー本体の自動アップデート。インストーラーを GitHub Releases に公開。",
+          "source": "Claude Code"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "name": "カレンダー",
+      "type": "repo",
+      "category": "記録・ツール",
+      "status": "active",
+      "purpose": "下にスクロールすると次の月が続けて表示される縦スクロール型のカレンダー。予定の管理と日本の祝日表示ができる。",
+      "tags": [
+        "HTML",
+        "JavaScript",
+        "GitHub Pages"
+      ],
+      "created": "2026-12-02",
+      "links": {
+        "repo": "https://github.com/Lumiere2110/calendar",
+        "site": "https://lumiere2110.github.io/calendar/",
+        "path": "Desktop自作modmodリポジトリcalendar"
+      },
+      "code": {
+        "languages": [
+          {
+            "name": "JavaScript",
+            "pct": 67.6
+          },
+          {
+            "name": "CSS",
+            "pct": 21.4
+          },
+          {
+            "name": "HTML",
+            "pct": 10.9
+          }
+        ],
+        "summary": "フレームワークを使わない静的サイト。月ごとのブロックをスクロールに合わせて上下に足していき、予定は localStorage に保存する。祝日は祝日法のルールから計算する。",
+        "basis": "ファイルサイズから集計",
+        "files": [
+          {
+            "path": "index.html",
+            "desc": "画面の骨組み（ヘッダー・月の一覧・日の予定と予定編集のダイアログ）"
+          },
+          {
+            "path": "js/app.js",
+            "desc": "無限スクロール・月の描画・予定の保存と繰り返しの計算・検索・書き出しと読み込み"
+          },
+          {
+            "path": "js/holidays.js",
+            "desc": "日本の祝日（振替休日・国民の休日を含む）の計算"
+          },
+          {
+            "path": "css/style.css",
+            "desc": "見た目（ダークモード・スマホ対応）"
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2026-12-02",
+          "summary": "リポジトリを作成。下へスクロールすると次の月が続く無限スクロールのカレンダーを作り、予定の追加・編集・削除、繰り返し、検索、祝日表示、週の始まりの切り替え、JSON の書き出しと読み込みを付けて GitHub Pages で公開",
           "source": "Claude Code"
         }
       ]
