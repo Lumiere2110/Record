@@ -2611,7 +2611,7 @@
     {
       "id": "chrome-sidebar",
       "name": "マイサイドバー（Chrome拡張）",
-      "type": "local",
+      "type": "repo",
       "category": "記録・ツール",
       "status": "active",
       "purpose": "リンク集・メモ・サイト表示をまとめた自分用の Chrome 拡張。画面の右端のボタンから開くサイドバーと、新しいタブのページ（時計・検索・リンク）を追加する。",
@@ -2621,21 +2621,57 @@
       ],
       "created": "2026-11-06",
       "links": {
+        "repo": "https://github.com/Lumiere2110/chrome-sidebar",
+        "download": "https://github.com/Lumiere2110/chrome-sidebar/releases/latest/download/chrome-sidebar.zip",
         "path": "Desktop\\自作mod\\modリポジトリ\\chrome-sidebar"
       },
       "code": {
         "languages": [
           {
-            "name": "JavaScript"
+            "name": "JavaScript",
+            "pct": 70.8
           },
           {
-            "name": "HTML"
+            "name": "CSS",
+            "pct": 17.8
           },
           {
-            "name": "CSS"
+            "name": "HTML",
+            "pct": 11.4
           }
         ],
-        "summary": "Chrome 拡張。manifest.json で拡張を定義し、サイドバーと新しいタブのページを HTML・CSS・JavaScript で作っている。"
+        "summary": "Chrome 拡張（Manifest V3）。サイドバーと新しいタブのページを HTML・CSS・JavaScript で作り、データは chrome.storage.local に保存する。",
+        "basis": "GitHub のファイル構成から集計",
+        "files": [
+          {
+            "path": "manifest.json",
+            "desc": "拡張機能の設定"
+          },
+          {
+            "path": "sidepanel.js",
+            "desc": "サイドバー本体（リンク集・複数メモと書式・サイト表示）"
+          },
+          {
+            "path": "sidepanel.html",
+            "desc": "サイドバーの画面"
+          },
+          {
+            "path": "sidepanel.css",
+            "desc": "サイドバーの見た目（ダークモード対応）"
+          },
+          {
+            "path": "edge-button.js",
+            "desc": "ページ右端の ☰ ボタンとページ内サイドバー"
+          },
+          {
+            "path": "newtab.js",
+            "desc": "新しいタブ（時計・検索・リンク）"
+          },
+          {
+            "path": "background.js",
+            "desc": "サイドパネルの開き方とサイト表示用のヘッダー設定"
+          }
+        ]
       },
       "log": [
         {
@@ -2651,6 +2687,11 @@
         {
           "date": "2026-12-02",
           "summary": "v2.0.1：リンク集と新しいタブの初期リンクにカレンダーを追加。保存済みのリンク集にも一度だけ自動で追加する（削除したら戻らない）",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "GitHub で公開（Lumiere2110/chrome-sidebar、v2.0.1 のリリースに zip を添付）。README にほかのパソコンの Chrome へ入れる手順を書いた",
           "source": "Claude Code"
         }
       ]
