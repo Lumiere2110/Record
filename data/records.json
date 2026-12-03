@@ -2614,7 +2614,7 @@
       "type": "repo",
       "category": "記録・ツール",
       "status": "active",
-      "purpose": "リンク集・メモ・サイト表示をまとめた自分用の Chrome 拡張。画面の右端のボタンから開くサイドバーと、新しいタブのページ（時計・検索・リンク）を追加する。",
+      "purpose": "リンク集・メモ・サイト表示をまとめた自分用の Chrome 拡張。画面の右端のボタンから開くサイドバーと、新しいタブのページ（時計・検索・リンク）を追加する。リンクとメモは Chrome の同期でほかのパソコンと共有できる。",
       "tags": [
         "Chrome拡張",
         "JavaScript"
@@ -2640,7 +2640,7 @@
             "pct": 11.4
           }
         ],
-        "summary": "Chrome 拡張（Manifest V3）。サイドバーと新しいタブのページを HTML・CSS・JavaScript で作り、データは chrome.storage.local に保存する。",
+        "summary": "Chrome 拡張（Manifest V3）。サイドバーと新しいタブのページを HTML・CSS・JavaScript で作り、データは chrome.storage.local に保存。background.js が chrome.storage.sync と行き来させてほかのパソコンと同期する（メモは圧縮・分割して保存）。",
         "basis": "GitHub のファイル構成から集計",
         "files": [
           {
@@ -2669,7 +2669,7 @@
           },
           {
             "path": "background.js",
-            "desc": "サイドパネルの開き方とサイト表示用のヘッダー設定"
+            "desc": "サイドパネルの開き方、サイト表示用のヘッダー設定、リンクとメモの同期"
           }
         ]
       },
@@ -2692,6 +2692,11 @@
         {
           "date": "2026-12-03",
           "summary": "GitHub で公開（Lumiere2110/chrome-sidebar、v2.0.1 のリリースに zip を添付）。README にほかのパソコンの Chrome へ入れる手順を書いた",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "2.1.0: リンクとメモの同期（Chrome の同期・同じ Google アカウント、メモは圧縮して分割保存、削除も伝わる）、同期の状態と使用量の表示、バックアップ（.json）の保存・読み込みを追加。拡張機能の ID を固定し、このパソコンの以前のデータは一度だけ自動で引き継ぐ",
           "source": "Claude Code"
         }
       ]
