@@ -2921,6 +2921,11 @@
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "v2.1.1 をリリース（サイドバーと新しいタブの左下にリポジトリ名を表示）",
+          "source": "Claude Code"
         }
       ]
     },
@@ -2999,6 +3004,11 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "v1.0.1 をリリース（Windows アプリ版も左下にリポジトリ名を表示）",
           "source": "Claude Code"
         }
       ]
@@ -3125,6 +3135,11 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名「freedom-land」を出す係(RepoBadge autoload)を追加し、Web 版を書き出し直した",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "v1.4.1 をリリース（パソコン版も左下にリポジトリ名を表示）",
           "source": "Claude Code"
         }
       ]
@@ -3332,6 +3347,11 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "1.1.1 をリリース（左下にリポジトリ名を表示。1.1.0 からは自動アップデート）",
           "source": "Claude Code"
         }
       ]
