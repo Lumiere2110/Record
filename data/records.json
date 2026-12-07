@@ -648,11 +648,11 @@
     },
     {
       "id": "typing-dojo",
-      "name": "打鍵道場",
+      "name": "言語道場",
       "type": "repo",
       "category": "タイピング",
       "status": "done",
-      "purpose": "漢字と英単語のタイピングゲーム（5段階レベル・ミスの解説付き）。",
+      "purpose": "漢字・英語（一般・TOEIC）・中国語のタイピングゲーム（5段階レベル・落下式・ミスの解説付き）。",
       "tags": [
         "HTML",
         "タイピング"
@@ -667,23 +667,31 @@
         "languages": [
           {
             "name": "JavaScript",
-            "pct": 68.8
+            "pct": 76.5
           },
           {
             "name": "HTML",
-            "pct": 31.2
+            "pct": 23.5
           }
         ],
-        "summary": "画面と処理は index.html、出題する単語は words.js に分けている。",
+        "summary": "画面と処理は index.html、出題データは words.js（漢字・英語一般）、toeic.js（TOEIC）、zh.js（中国語）に分けている。",
         "basis": "GitHub のファイル構成から集計",
         "files": [
           {
             "path": "index.html",
-            "desc": "画面・レベル選択・タイピングの判定・ミスの解説"
+            "desc": "画面・種目とレベル選択・落下と時間切れ・タイピングの判定・ミスの解説"
           },
           {
             "path": "words.js",
             "desc": "漢字と英単語 500語（5段階×各50語×2種類）"
+          },
+          {
+            "path": "toeic.js",
+            "desc": "TOEIC に出る単語・熟語 250（5段階×50）"
+          },
+          {
+            "path": "zh.js",
+            "desc": "中国語 250語（簡体字・ピンイン・意味・解説、5段階×50）"
           }
         ]
       },
@@ -696,6 +704,11 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "「言語道場」に改名。漢字は読みのガイドを出さず落ちてくる漢字の読みを打つ形式にし、中国語（ピンイン入力）と英語の TOEIC セット（単語・熟語のみ）を追加。プレイ画面を大きくした。",
           "source": "Claude Code"
         }
       ]
