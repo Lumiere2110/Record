@@ -1512,6 +1512,11 @@
         },
         {
           "date": "2026-12-07",
+          "summary": "3.1.15: nouryoku 3.1.15: 立法の看板設置・裁判クールダウン調整",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
         }
@@ -2431,6 +2436,11 @@
         {
           "date": "2026-12-07",
           "summary": "3.1.14: nouryoku 教科書 3.1.14 更新",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "3.1.15: nouryoku 教科書 3.1.15 更新",
           "source": "Claude Code"
         }
       ]
