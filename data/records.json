@@ -1581,6 +1581,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-09",
+          "summary": "3.1.22: nouryoku 3.1.22: 変身を完全コピー化（HP0で解除・強さ別クールダウン・左リストUI）、Mobの能力「洞窟グモ」",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2536,6 +2541,11 @@
         {
           "date": "2026-12-09",
           "summary": "3.1.21: 教科書: 変身のMobの能力を追記",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-09",
+          "summary": "3.1.22: 教科書: 変身の新仕様と洞窟グモを追記",
           "source": "Claude Code"
         }
       ]
