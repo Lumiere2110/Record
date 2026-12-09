@@ -1586,6 +1586,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-09",
+          "summary": "3.1.23: nouryoku 3.1.23: 天照の炎の消え方・要塞64個消費・建築モード2/5消費・PPエイダー",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2546,6 +2551,11 @@
         {
           "date": "2026-12-09",
           "summary": "3.1.22: 教科書: 変身の新仕様と洞窟グモを追記",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-09",
+          "summary": "3.1.23: 教科書: 天照・変身・建築の変更を追記",
           "source": "Claude Code"
         }
       ]
