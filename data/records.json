@@ -1606,6 +1606,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-09",
+          "summary": "3.1.27: nouryoku 3.1.27: 霊媒の技「霊圧解放」追加、五竜点滅を足元から飛ぶ2頭の龍に",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2586,6 +2591,11 @@
         {
           "date": "2026-12-09",
           "summary": "3.1.26: 教科書: 怪物の攻撃力・移動速度を更新",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-09",
+          "summary": "3.1.27: 教科書: 霊圧解放と新しい五竜点滅を追記",
           "source": "Claude Code"
         }
       ]
