@@ -1596,6 +1596,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-09",
+          "summary": "3.1.25: nouryoku 3.1.25: 巨体のパッシブ「鉄槌」と状態異常「スタン」（白黒画面・耳鳴り）、巨体の調整",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2566,6 +2571,11 @@
         {
           "date": "2026-12-09",
           "summary": "3.1.24: 教科書: 3.1.24（ガラスのハーフブロック）",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-09",
+          "summary": "3.1.25: 教科書: 巨体の鉄槌・衝撃吸収とスタンを追記、未開発の鉄槌を削除",
           "source": "Claude Code"
         }
       ]
