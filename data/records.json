@@ -1651,6 +1651,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-11",
+          "summary": "3.1.33: nouryoku 3.1.33: 蒼火墜・黒渦・死角潜行・瞬影、月牙天衝と影操の調整",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2661,6 +2666,11 @@
         {
           "date": "2026-12-11",
           "summary": "3.1.32: 教科書: 火傷・スタン・ウイルス・特殊攻撃力、各能力の調整 (3.1.32)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "3.1.33: 教科書: 蒼火墜・黒渦・死角潜行・瞬影 (3.1.33)",
           "source": "Claude Code"
         }
       ]
