@@ -1626,6 +1626,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-11",
+          "summary": "3.1.31: nouryoku 3.1.31: 黄煌厳霊離宮の雷の見た目を、白紫のギザギザの雷の線に変更",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2626,6 +2631,11 @@
         {
           "date": "2026-12-09",
           "summary": "3.1.30: 教科書: クレイジースロットの武器の性能とゲージ (3.1.30)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "3.1.31: 教科書: 黄煌厳霊離宮の雷の見た目 (3.1.31)",
           "source": "Claude Code"
         }
       ]
