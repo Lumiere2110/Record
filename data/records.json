@@ -1646,6 +1646,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-11",
+          "summary": "3.1.32: nouryoku 3.1.32: 特殊攻撃力・火傷・1.0K表示、各能力の調整",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2651,6 +2656,11 @@
         {
           "date": "2026-12-11",
           "summary": "3.1.31: 教科書: 黄煌厳霊離宮の雷の見た目 (3.1.31)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-11",
+          "summary": "3.1.32: 教科書: 火傷・スタン・ウイルス・特殊攻撃力、各能力の調整 (3.1.32)",
           "source": "Claude Code"
         }
       ]
