@@ -1676,6 +1676,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-13",
+          "summary": "3.1.38: nouryoku 3.1.38: 雷鳴の強化、暗殺のベンズナイフ",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2711,6 +2716,11 @@
         {
           "date": "2026-12-13",
           "summary": "3.1.37: 教科書: 各能力の調整 (3.1.37)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "3.1.38: 教科書: 雷鳴・暗殺 (3.1.38)",
           "source": "Claude Code"
         }
       ]
