@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "items": [
     {
       "id": "record",
@@ -3729,6 +3729,46 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
+          "source": "Claude Code"
+        }
+      ]
+    },
+    {
+      "id": "interactive-learning-world",
+      "name": "Interactive Learning World",
+      "type": "repo",
+      "category": "ゲーム",
+      "status": "active",
+      "purpose": "数学・物理・情報・工学の教材を、3Dの研究施設を歩き回りながら操作・観察して学ぶ Unity 製の学習シミュレーター（教材提供型）。",
+      "tags": [
+        "Unity",
+        "C#",
+        "設計段階"
+      ],
+      "created": "2026-12-13",
+      "links": {
+        "repo": "https://github.com/Lumiere2110/Interactive-Learning-World",
+        "path": "Desktop\\自作mod\\modリポジトリ\\Interactive-Learning-World"
+      },
+      "code": {
+        "languages": [],
+        "summary": "まだ設計書のみ。計算（純C#）・表示・解説を asmdef で分離し、教材は共通インターフェースのモジュールとして追加する設計。",
+        "basis": "設計段階のためコードなし",
+        "files": [
+          {
+            "path": "docs/DESIGN.md",
+            "desc": "設計書（アーキテクチャ・教材モジュール仕様・最初の教材「集合と二項関係」の計画・テスト方針・決定事項）"
+          },
+          {
+            "path": "README.md",
+            "desc": "概要"
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2026-12-13",
+          "summary": "リポジトリを作成。追加開発指示書をもとに設計書 v0.2 を作り、エンジン Unity 6・自作ロープリモデル・教材データ JSON に決定",
           "source": "Claude Code"
         }
       ]
