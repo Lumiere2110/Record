@@ -1666,6 +1666,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-13",
+          "summary": "3.1.36: nouryoku 3.1.36: 新しい能力「切札」",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2691,6 +2696,11 @@
         {
           "date": "2026-12-11",
           "summary": "3.1.35: 教科書: クレイジースロットの武器10種と特別技 (3.1.35)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "3.1.36: 教科書: 切札 (3.1.36)",
           "source": "Claude Code"
         }
       ]
