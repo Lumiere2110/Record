@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "record",
@@ -3789,6 +3789,14 @@
             "desc": "開発状況と未解決の問題"
           },
           {
+            "path": "Assets/ILW/Pure/Models.Math/Sets",
+            "desc": "集合・二項関係・関係の性質判定・閉包・同値類・半順序の計算クラス"
+          },
+          {
+            "path": "Assets/ILW/Tests/Pure/Math/Sets",
+            "desc": "集合・関係のテスト（定義どおりの素朴な判定との総当たり比較、OEIS の既知の値との比較）"
+          },
+          {
             "path": "Assets/ILW/Pure",
             "desc": "純C#層（Learning Core・Assessment・Model Engine）の asmdef"
           },
@@ -3819,6 +3827,11 @@
         {
           "date": "2026-12-13",
           "summary": "S1：Unity 6 プロジェクトの骨組みと10システム分の asmdef、依存方向を検査する構造テスト（8件）、dotnet test 用プロジェクトを追加。dotnet 側は全件合格、Unity 側はライセンス未有効化のため未実行",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "S2：集合（和・積・差・補・直積・冪集合）と二項関係（逆関係・合成）、反射・対称・反対称・推移などの性質判定を反例付きで実装。全関係の総当たりと OEIS の既知の値で検証し、テストは59件すべて合格",
           "source": "Claude Code"
         }
       ]
