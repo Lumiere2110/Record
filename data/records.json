@@ -3779,7 +3779,7 @@
       "type": "repo",
       "category": "ゲーム",
       "status": "active",
-      "purpose": "数学・物理・情報・工学の教材を、3Dの研究施設を歩き回りながら操作・観察して学ぶ Unity 製の学習シミュレーター（教材提供型）。",
+      "purpose": "数学・物理・情報・工学の教材を、3Dの研究施設を歩き回りながら操作・観察して学ぶ Unity 製の学習シミュレーター（教材提供型）。白衣の研究員を一人称・三人称で動かし、分野別の区画にある教材ブースから教材を開く。",
       "tags": [
         "Unity",
         "C#",
@@ -3834,7 +3834,7 @@
           },
           {
             "path": "tools/run-tests.ps1",
-            "desc": "dotnet test と Unity EditMode をまとめて実行"
+            "desc": "dotnet test と Unity EditMode・PlayMode をまとめて実行"
           },
           {
             "path": "Assets/ILW/Pure/LearningCore",
@@ -3847,6 +3847,26 @@
           {
             "path": "Assets/StreamingAssets/Lessons",
             "desc": "教材データ JSON（題名・学習目標・用語・数式と意味・解説・パラメータ表示名）"
+          },
+          {
+            "path": "Assets/ILW/Runtime/Player",
+            "desc": "キャラクターの移動・ローポリの研究員モデル・手続き型の歩行アニメーション・調べる対象の選択"
+          },
+          {
+            "path": "Assets/ILW/Runtime/World",
+            "desc": "研究施設の配置（分野別の区画・教材ブースの自動配置）と組み立て"
+          },
+          {
+            "path": "Assets/ILW/Runtime/Game",
+            "desc": "Game Core（教材カタログ・Input System の入力・状態・HUD・自動撮影）"
+          },
+          {
+            "path": "Assets/ILW/Tests/Play",
+            "desc": "PlayMode テスト（歩いてブースに着き教材を開く、カメラ、アニメーション、配置）"
+          },
+          {
+            "path": "docs/screenshots",
+            "desc": "自動撮影したゲーム画面"
           }
         ]
       },
@@ -3879,6 +3899,11 @@
         {
           "date": "2026-12-14",
           "summary": "S4：教材の共通基盤（教材ID・共通インターフェース・パラメータ・登録簿・セッション・自前の JSON パーサー）と、教材「集合と二項関係」のクラス・プリセット・教材データ JSON を追加。テストは dotnet・Unity とも156件すべて合格",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "S5：遊べる最初の版。研究施設（数学・物理・情報・工学の区画）を白衣の研究員で歩き、一人称・三人称を切り替え、教材ブースを調べて「集合と二項関係」を開ける。モデル・アニメーションはすべてコードで作成。PlayMode テスト14件を追加（区画の重なりと案内の再表示漏れをテストで見つけて修正）、Windows ビルドとスクリーンショットで動作確認",
           "source": "Claude Code"
         }
       ]
