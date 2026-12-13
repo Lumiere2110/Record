@@ -3835,6 +3835,18 @@
           {
             "path": "tools/run-tests.ps1",
             "desc": "dotnet test と Unity EditMode をまとめて実行"
+          },
+          {
+            "path": "Assets/ILW/Pure/LearningCore",
+            "desc": "教材の共通基盤（教材ID・共通インターフェース・パラメータ・スナップショット・登録簿・セッション・JSON 読み込み）"
+          },
+          {
+            "path": "Assets/ILW/Pure/Lessons/Math.Sets",
+            "desc": "教材「集合と二項関係」（パラメータ・プリセット・計算結果）"
+          },
+          {
+            "path": "Assets/StreamingAssets/Lessons",
+            "desc": "教材データ JSON（題名・学習目標・用語・数式と意味・解説・パラメータ表示名）"
           }
         ]
       },
@@ -3862,6 +3874,11 @@
         {
           "date": "2026-12-14",
           "summary": "Unity ライセンス有効化後に Unity EditMode でテストを実行し、S1〜S3 の全94件が合格。Unity が生成した .meta・ProjectSettings をコミットして S1 を完了",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "S4：教材の共通基盤（教材ID・共通インターフェース・パラメータ・登録簿・セッション・自前の JSON パーサー）と、教材「集合と二項関係」のクラス・プリセット・教材データ JSON を追加。テストは dotnet・Unity とも156件すべて合格",
           "source": "Claude Code"
         }
       ]
