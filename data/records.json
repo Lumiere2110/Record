@@ -3743,7 +3743,7 @@
       "tags": [
         "Unity",
         "C#",
-        "設計段階"
+        "開発中"
       ],
       "created": "2026-12-13",
       "links": {
@@ -3751,17 +3751,42 @@
         "path": "Desktop\\自作mod\\modリポジトリ\\Interactive-Learning-World"
       },
       "code": {
-        "languages": [],
-        "summary": "まだ設計書のみ。計算（純C#）・表示・解説を asmdef で分離し、教材は共通インターフェースのモジュールとして追加する設計。",
-        "basis": "設計段階のためコードなし",
+        "languages": [
+          {
+            "name": "C#",
+            "pct": 100
+          }
+        ],
+        "summary": "Unity 6 プロジェクト。計算・教材（純C#、Unity 非参照）と表示・ゲーム側を asmdef で分離し、依存方向は構造テストで固定。純C#層は dotnet test でも同じソースを検証する。",
+        "basis": "ファイルサイズから集計",
         "files": [
           {
             "path": "docs/DESIGN.md",
-            "desc": "設計書（アーキテクチャ・教材モジュール仕様・最初の教材「集合と二項関係」の計画・テスト方針・決定事項）"
+            "desc": "設計書"
           },
           {
-            "path": "README.md",
-            "desc": "概要"
+            "path": "docs/STATUS.md",
+            "desc": "開発状況と未解決の問題"
+          },
+          {
+            "path": "Assets/ILW/Pure",
+            "desc": "純C#層（Learning Core・Assessment・Model Engine）の asmdef"
+          },
+          {
+            "path": "Assets/ILW/Runtime",
+            "desc": "Unity 側（Game・Player・Camera・World・Visualization・LearningUI・Save）の asmdef"
+          },
+          {
+            "path": "Assets/ILW/Tests/Pure/Architecture",
+            "desc": "システム分離・依存方向を検査する構造テスト"
+          },
+          {
+            "path": "Tests.DotNet/ILW.PureTests.csproj",
+            "desc": "Unity なしで純C#層をテストする dotnet プロジェクト"
+          },
+          {
+            "path": "tools/run-tests.ps1",
+            "desc": "dotnet test と Unity EditMode をまとめて実行"
           }
         ]
       },
@@ -3769,6 +3794,11 @@
         {
           "date": "2026-12-13",
           "summary": "リポジトリを作成。追加開発指示書をもとに設計書 v0.2 を作り、エンジン Unity 6・自作ロープリモデル・教材データ JSON に決定",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "S1：Unity 6 プロジェクトの骨組みと10システム分の asmdef、依存方向を検査する構造テスト（8件）、dotnet test 用プロジェクトを追加。dotnet 側は全件合格、Unity 側はライセンス未有効化のため未実行",
           "source": "Claude Code"
         }
       ]
