@@ -1716,6 +1716,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-14",
+          "summary": "3.1.45: nouryoku 3.1.45: 幻夢に夢遊・夢無双（月の戦士・ムーンソード）、ベンズナイフ",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2786,6 +2791,11 @@
         {
           "date": "2026-12-14",
           "summary": "3.1.44: 教科書: 煉獄 (3.1.44)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "3.1.45: 教科書: 幻夢・暗殺 (3.1.45)",
           "source": "Claude Code"
         }
       ]
