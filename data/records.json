@@ -3927,6 +3927,79 @@
           "source": "Claude Code"
         }
       ]
+    },
+    {
+      "id": "game-creator",
+      "name": "Game Creator",
+      "type": "repo",
+      "category": "ゲーム",
+      "status": "active",
+      "private": true,
+      "purpose": "プログラミングを学びながら、自分の書いたコードでゲームやウェブサイトを作る学習ゲーム。Godot と Python で開発中。",
+      "tags": [
+        "Python",
+        "GDScript",
+        "Godot",
+        "非公開リポジトリ"
+      ],
+      "created": "2026-12-14",
+      "links": {},
+      "code": {
+        "languages": [
+          {
+            "name": "Python",
+            "pct": 73.7
+          },
+          {
+            "name": "GDScript",
+            "pct": 24.6
+          },
+          {
+            "name": "GLSL",
+            "pct": 1.7
+          }
+        ],
+        "summary": "Godot 4 のクライアント（画面・エディタ）と、プレイヤーのコードを別プロセスで動かす Python ランナー、教材データ（content/）に分けている。テストは GitHub Actions で実行する。（非公開リポジトリ）",
+        "basis": "GitHub のファイル構成から集計",
+        "files": [
+          {
+            "path": "client/scenes/main.gd",
+            "desc": "タイトル画面"
+          },
+          {
+            "path": "client/scripts/content_db.gd",
+            "desc": "教材データの読み込み"
+          },
+          {
+            "path": "runners/python/runner.py",
+            "desc": "実行の依頼を受けて時間・メモリ・出力量を制限する外側のランナー"
+          },
+          {
+            "path": "runners/python/worker.py",
+            "desc": "プレイヤーのコードを実行し、ファイル・ネットワークなどを止めるサンドボックス"
+          },
+          {
+            "path": "runners/python/limits.py",
+            "desc": "OS の機能（Job Object / setrlimit）による制限"
+          },
+          {
+            "path": "content/catalog.json",
+            "desc": "教材の入口"
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2026-12-14",
+          "summary": "段階0：Godot の土台・Python ランナー・CI を作った",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "段階1：実行ランナーにメモリ・CPU 時間・ファイル・ネットワーク・出力量の制限（サンドボックス）を入れ、main にマージした",
+          "source": "Claude Code"
+        }
+      ]
     }
   ]
 }
