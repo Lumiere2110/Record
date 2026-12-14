@@ -1711,6 +1711,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-14",
+          "summary": "3.1.44: nouryoku 3.1.44: 煉獄で溶岩の中を泳げるように",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2776,6 +2781,11 @@
         {
           "date": "2026-12-14",
           "summary": "3.1.43: 教科書: 円舞・俺のカード・要塞 (3.1.43)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "3.1.44: 教科書: 煉獄 (3.1.44)",
           "source": "Claude Code"
         }
       ]
