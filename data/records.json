@@ -1696,6 +1696,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-14",
+          "summary": "3.1.41: nouryoku 3.1.41: 新能力 電算（ターミナル・独自言語デンコード）、波動弾の見た目、鳥籠ブロック",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2746,6 +2751,11 @@
         {
           "date": "2026-12-14",
           "summary": "3.1.40: 教科書: 召喚の神器 (3.1.40)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "3.1.41: 教科書: 電算・波動弾・鳥籠 (3.1.41)",
           "source": "Claude Code"
         }
       ]
