@@ -1701,6 +1701,11 @@
           "source": "Claude Code"
         },
         {
+          "date": "2026-12-14",
+          "summary": "3.1.42: nouryoku 3.1.42: 迅雷を単発技に",
+          "source": "Claude Code"
+        },
+        {
           "date": "2026-12-07",
           "summary": "教科書の生成スクリプト(gen.pl)で、配布サイト用の版の左下に小さく「mod-site」と出すようにした",
           "source": "Claude Code"
@@ -2756,6 +2761,11 @@
         {
           "date": "2026-12-14",
           "summary": "3.1.41: 教科書: 電算・波動弾・鳥籠 (3.1.41)",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "3.1.42: 教科書: 迅雷 (3.1.42)",
           "source": "Claude Code"
         }
       ]
