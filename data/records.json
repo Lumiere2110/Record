@@ -3957,16 +3957,16 @@
       "code": {
         "languages": [
           {
-            "name": "Python",
-            "pct": 73.7
+            "name": "GDScript",
+            "pct": 50.5
           },
           {
-            "name": "GDScript",
-            "pct": 24.6
+            "name": "Python",
+            "pct": 48.5
           },
           {
             "name": "GLSL",
-            "pct": 1.7
+            "pct": 0.9
           }
         ],
         "summary": "Godot 4 のクライアント（画面・エディタ）と、プレイヤーのコードを別プロセスで動かす Python ランナー、教材データ（content/）に分けている。テストは GitHub Actions で実行する。（非公開リポジトリ）",
@@ -3975,6 +3975,22 @@
           {
             "path": "client/scenes/main.gd",
             "desc": "タイトル画面"
+          },
+          {
+            "path": "client/scenes/editor_screen.gd",
+            "desc": "コードエディタ画面（色分け・補完・字下げ・実行・エラー表示・保存）"
+          },
+          {
+            "path": "client/scripts/runner_client.gd",
+            "desc": "ランナーを別プロセスで呼んで結果を受け取る"
+          },
+          {
+            "path": "client/scripts/project_store.gd",
+            "desc": "プレイヤーのコードの保存と読み込み"
+          },
+          {
+            "path": "content/languages/python/editor.json",
+            "desc": "Python のエディタ設定（キーワード・補完候補・最初のコード）"
           },
           {
             "path": "client/scripts/content_db.gd",
@@ -4007,6 +4023,11 @@
         {
           "date": "2026-12-14",
           "summary": "段階1：実行ランナーにメモリ・CPU 時間・ファイル・ネットワーク・出力量の制限（サンドボックス）を入れ、main にマージした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "段階2：コードエディタ画面を作った（色分け・補完・自動字下げ・F5 で実行・エラー行の表示・自動保存）。input() に対応し、main にマージした",
           "source": "Claude Code"
         }
       ]
