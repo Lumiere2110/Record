@@ -4088,6 +4088,18 @@
           {
             "path": "content/curriculum/python/snake/",
             "desc": "コースとレッスン（解説・課題・正解コード・わざと間違えたコード・クイズ）"
+          },
+          {
+            "path": "content/languages/python/errors.json",
+            "desc": "エラー解説（意味・ヒント・原因と直し方・メッセージのパターン・類似問題）"
+          },
+          {
+            "path": "client/scripts/error_help.gd",
+            "desc": "エラーに合う解説とパターンを選ぶ"
+          },
+          {
+            "path": "client/scenes/practice_panel.gd",
+            "desc": "エラーの類似問題（直す行と直し方を選ぶ）"
           }
         ]
       },
@@ -4109,7 +4121,12 @@
         },
         {
           "date": "2026-12-15",
-          "summary": "段階3：教材の形式・自動採点・教材の検証ツールと、Python の入門レッスン5本（print・変数・input・if・関数）を作った。解説のコード例・正解コード・クイズの答えを実際に動かして確かめる。PR #4 を作成（CI 成功、マージ前）",
+          "summary": "段階3：教材の形式・自動採点・教材の検証ツールと、Python の入門レッスン5本（print・変数・input・if・関数）を作った。解説のコード例・正解コード・クイズの答えを実際に動かして確かめる。PR #4 で main にマージした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "段階4：エラー学習を作った。18種類のエラーに意味・段階的なヒント・原因と直し方・類似問題を用意し、ヒントをすべて見るまで答えを出さない。終わらない print のループでランナーが落ちる不具合も直した。PR #5 を作成（CI 成功、マージ前）",
           "source": "Claude Code"
         }
       ]
