@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "id": "record",
@@ -1083,6 +1083,11 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "作品一覧（works.html）の21番目に「Interactive Learning World」のカードを追加。クリックすると GitHub のリポジトリが開く",
           "source": "Claude Code"
         }
       ]
