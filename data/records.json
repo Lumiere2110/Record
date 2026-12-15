@@ -1089,6 +1089,11 @@
           "date": "2026-12-15",
           "summary": "作品一覧（works.html）の21番目に「Interactive Learning World」のカードを追加。クリックすると GitHub のリポジトリが開く",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "作品一覧（works.html）の22番目に「Game Creator」のカードを追加。リポジトリが非公開のためリンクはなく、「開発中」のタグを付けた",
+          "source": "Claude Code"
         }
       ]
     },
@@ -4034,11 +4039,11 @@
         "files": [
           {
             "path": "client/scenes/main.gd",
-            "desc": "タイトル画面"
+            "desc": "タイトル・言語/ジャンル選択・コース（レッスン一覧）の画面"
           },
           {
             "path": "client/scenes/editor_screen.gd",
-            "desc": "コードエディタ画面（色分け・補完・字下げ・実行・エラー表示・保存）"
+            "desc": "コードエディタ画面（色分け・補完・字下げ・実行・エラー表示・保存、レッスンの解説と採点）"
           },
           {
             "path": "client/scripts/runner_client.gd",
@@ -4071,6 +4076,18 @@
           {
             "path": "content/catalog.json",
             "desc": "教材の入口"
+          },
+          {
+            "path": "runners/python/grader.py",
+            "desc": "課題の採点（出力を比べるテストと、関数の返す値を比べるテスト）"
+          },
+          {
+            "path": "tools/validate/validate_content.py",
+            "desc": "教材の検証ツール（コード例・正解・クイズの答えを実際に動かして確かめる）"
+          },
+          {
+            "path": "content/curriculum/python/snake/",
+            "desc": "コースとレッスン（解説・課題・正解コード・わざと間違えたコード・クイズ）"
           }
         ]
       },
@@ -4088,6 +4105,11 @@
         {
           "date": "2026-12-14",
           "summary": "段階2：コードエディタ画面を作った（色分け・補完・自動字下げ・F5 で実行・エラー行の表示・自動保存）。input() に対応し、main にマージした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "段階3：教材の形式・自動採点・教材の検証ツールと、Python の入門レッスン5本（print・変数・input・if・関数）を作った。解説のコード例・正解コード・クイズの答えを実際に動かして確かめる。PR #4 を作成（CI 成功、マージ前）",
           "source": "Claude Code"
         }
       ]
