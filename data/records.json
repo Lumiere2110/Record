@@ -1225,6 +1225,11 @@
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "全Modを Minecraft 26.4 / NeoForge 26.4.0.31-beta 用に更新（バッジ・説明・配布jar）",
+          "source": "Claude Code"
         }
       ]
     },
@@ -1811,6 +1816,11 @@
           "date": "2026-10-18",
           "summary": "Magic Weapons mod 1.0.0 を作成",
           "source": "GitHub"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3099,6 +3109,11 @@
           "date": "2026-10-13",
           "summary": "1.4.0 まで更新（村人とゾンビ、魚・イカの陸上がり防止、ネコの攻撃力などを調整）",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "1.5.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3130,6 +3145,11 @@
           "date": "2026-10-12",
           "summary": "Mob Wars mod 1.0.0 を作成",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応（開発環境\\mobwars に Gradle プロジェクトを作成）",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3160,6 +3180,11 @@
         {
           "date": "2026-10-13",
           "summary": "職業 mod 1.0.0 を作成し、1.5.0 まで更新（ステータス、キャラ・職業レベル、スキルツリー、ネザースターでの職業変更、剣士の突進斬り）",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "1.6.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
           "source": "Claude Code"
         }
       ]
@@ -3193,6 +3218,11 @@
           "date": "2026-10-16",
           "summary": "Battle mod 1.0.0 を作成",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3224,6 +3254,11 @@
         {
           "date": "2026-10-18",
           "summary": "Programming mod 1.0.0 を作成（変数・if・while・for・関数・リスト・辞書が使える言語、ロボットの移動・採掘・設置、サンプルとヘルプ）",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
           "source": "Claude Code"
         }
       ]
