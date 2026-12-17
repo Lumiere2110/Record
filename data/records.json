@@ -1099,6 +1099,11 @@
           "date": "2026-12-18",
           "summary": "Works に SBC（サイバーセキュリティ・カードバトル）のカードを追加した",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "Works の SBC の説明に CPU対戦を追記した",
+          "source": "Claude Code"
         }
       ]
     },
