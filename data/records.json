@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "record",
@@ -4202,6 +4202,94 @@
         {
           "date": "2026-12-15",
           "summary": "段階4：エラー学習を作った。18種類のエラーに意味・段階的なヒント・原因と直し方・類似問題を用意し、ヒントをすべて見るまで答えを出さない。終わらない print のループでランナーが落ちる不具合も直した。PR #5 を作成（CI 成功、マージ前）",
+          "source": "Claude Code"
+        }
+      ]
+    },
+    {
+      "id": "sbc",
+      "name": "SBC（サイバーセキュリティ・カードバトル）",
+      "type": "repo",
+      "category": "ゲーム",
+      "status": "active",
+      "purpose": "情報セキュリティを題材に、攻撃・防御・カウンターのカードで相手のサーバーを攻撃し合う1対1のターン制カードゲーム。カードを通じてセキュリティの用語に親しむことが目的。今はルールを確かめるためのプロトタイプ。",
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "カードゲーム",
+        "セキュリティ",
+        "ローカル対戦"
+      ],
+      "created": "2026-12-18",
+      "links": {
+        "repo": "https://github.com/Lumiere2110/SBC",
+        "site": "https://lumiere2110.github.io/SBC/"
+      },
+      "code": {
+        "languages": [
+          {
+            "name": "JavaScript",
+            "pct": 73.8
+          },
+          {
+            "name": "CSS",
+            "pct": 17.3
+          },
+          {
+            "name": "HTML",
+            "pct": 8.9
+          }
+        ],
+        "summary": "ビルド不要の HTML/CSS/JavaScript。ルールの数値・カードデータ・効果処理・ターン・AP・HP・勝敗判定をそれぞれ別ファイルに分け、画面表示（ui.js）はロジックを呼ぶだけにしている。ロジックは Node で自動テストできる。",
+        "basis": "GitHub のファイル構成から集計",
+        "files": [
+          {
+            "path": "js/cards.js",
+            "desc": "カードデータ（名前・AP・効果・枚数・実際の技術の参考説明）を一か所で管理"
+          },
+          {
+            "path": "js/effects.js",
+            "desc": "カード効果の処理（攻撃・ファイアウォール・回復・反撃・カード取得）"
+          },
+          {
+            "path": "js/game.js",
+            "desc": "進行役：カード使用・防御タイミング・中央サーバーアクセス・ターン終了の操作"
+          },
+          {
+            "path": "js/ui.js",
+            "desc": "画面表示（盤面・手札・画面受け渡しカバー・勝敗画面）"
+          },
+          {
+            "path": "js/config.js",
+            "desc": "ルールの数値（初期HP20・AP6・取得コストなど）"
+          },
+          {
+            "path": "js/turn.js",
+            "desc": "ターン管理（AP回復・相手への交代）"
+          },
+          {
+            "path": "js/hp.js",
+            "desc": "HP管理（ダメージ・軽減・回復）"
+          },
+          {
+            "path": "js/ap.js",
+            "desc": "AP管理"
+          },
+          {
+            "path": "js/victory.js",
+            "desc": "勝敗判定・引き分け判定"
+          },
+          {
+            "path": "tests/logic.test.js",
+            "desc": "ロジックの自動テスト"
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2026-12-18",
+          "summary": "プロトタイプを作成。6種類のカード、AP・HP、ターン交代、相手ターン中の防御・カウンター、中央共有サーバーからのカード取得、手札を隠す画面受け渡し、勝敗画面と再戦を実装し、GitHub Pages で公開した。",
           "source": "Claude Code"
         }
       ]
