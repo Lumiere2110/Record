@@ -1094,6 +1094,11 @@
           "date": "2026-12-15",
           "summary": "作品一覧（works.html）の22番目に「Game Creator」のカードを追加。リポジトリが非公開のためリンクはなく、「開発中」のタグを付けた",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "Works に SBC（サイバーセキュリティ・カードバトル）のカードを追加した",
+          "source": "Claude Code"
         }
       ]
     },
@@ -4290,6 +4295,11 @@
         {
           "date": "2026-12-18",
           "summary": "プロトタイプを作成。6種類のカード、AP・HP、ターン交代、相手ターン中の防御・カウンター、中央共有サーバーからのカード取得、手札を隠す画面受け渡し、勝敗画面と再戦を実装し、GitHub Pages で公開した。",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "ポートフォリオ（my_web）の Works に掲載した",
           "source": "Claude Code"
         }
       ]
