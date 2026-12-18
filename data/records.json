@@ -1240,6 +1240,11 @@
           "date": "2026-12-15",
           "summary": "全Modを Minecraft 26.4 / NeoForge 26.4.0.31-beta 用に更新（バッジ・説明・配布jar）",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "全Modを Minecraft 26.4.1 / NeoForge 26.4.1.0-beta 用に更新",
+          "source": "Claude Code"
         }
       ]
     },
@@ -1840,6 +1845,11 @@
         {
           "date": "2026-12-15",
           "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "1.1.1: Minecraft 26.4.1 / NeoForge 26.4.1.0-beta に対応（26.4.1 以降の 26.4.x で動く）",
           "source": "Claude Code"
         }
       ]
@@ -3144,6 +3154,11 @@
           "date": "2026-12-15",
           "summary": "1.5.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "1.5.1: Minecraft 26.4.1 / NeoForge 26.4.1.0-beta に対応（26.4.1 以降の 26.4.x で動く）",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3180,6 +3195,11 @@
           "date": "2026-12-15",
           "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応（開発環境\\mobwars に Gradle プロジェクトを作成）",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "1.1.1: Minecraft 26.4.1 / NeoForge 26.4.1.0-beta に対応（26.4.1 以降の 26.4.x で動く）",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3215,6 +3235,11 @@
         {
           "date": "2026-12-15",
           "summary": "1.6.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "1.6.1: Minecraft 26.4.1 / NeoForge 26.4.1.0-beta に対応（26.4.1 以降の 26.4.x で動く）",
           "source": "Claude Code"
         }
       ]
@@ -3253,6 +3278,11 @@
           "date": "2026-12-15",
           "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "1.1.1: Minecraft 26.4.1 / NeoForge 26.4.1.0-beta に対応（26.4.1 以降の 26.4.x で動く）",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3289,6 +3319,11 @@
         {
           "date": "2026-12-15",
           "summary": "1.1.0: Minecraft 26.4 / NeoForge 26.4.0.31-beta に対応",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-18",
+          "summary": "1.1.1: Minecraft 26.4.1 / NeoForge 26.4.1.0-beta に対応（26.4.1 以降の 26.4.x で動く）",
           "source": "Claude Code"
         }
       ]
