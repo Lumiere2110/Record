@@ -4322,16 +4322,16 @@
       "code": {
         "languages": [
           {
-            "name": "Python",
-            "pct": 57.5
+            "name": "GDScript",
+            "pct": 60.1
           },
           {
-            "name": "GDScript",
-            "pct": 42.1
+            "name": "Python",
+            "pct": 39.8
           },
           {
             "name": "GLSL",
-            "pct": 0.3
+            "pct": 0.1
           }
         ],
         "summary": "Godot 4 のクライアント（画面・エディタ）と、プレイヤーのコードを別プロセスで動かす Python ランナー、教材データ（content/）に分けている。テストは GitHub Actions で実行する。（非公開リポジトリ）",
@@ -4400,6 +4400,18 @@
           {
             "path": "client/scenes/practice_panel.gd",
             "desc": "エラーの類似問題（直す行と直し方を選ぶ）"
+          },
+          {
+            "path": "client/scripts/game_runner_session.gd",
+            "desc": "ゲーム中に動かし続ける Python プロセスとの通信"
+          },
+          {
+            "path": "client/scenes/quiz_panel.gd",
+            "desc": "理解度クイズの画面（5形式）"
+          },
+          {
+            "path": "client/scripts/progress_store.gd",
+            "desc": "学習の進捗の保存・復元"
           }
         ]
       },
@@ -4432,6 +4444,16 @@
         {
           "date": "2026-12-25",
           "summary": "設計・レビュー・実装を Google Gemini（Antigravity CLI）に任せる進め方に変えた。段階3のレッスン5本の解説と採点テスト、段階4のエラー解説・画面・サンドボックスを Gemini のレビューをもとに直し、PR #5 を main にマージして Windows 版を更新した",
+          "source": "Claude Code + Gemini"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "段階5：スネーク系ゲームを組み込んだ。プレイヤーの update(state) を1ティックごとに呼び、自動実行・1ステップ・停止ができる。PR #6 で main にマージした",
+          "source": "Claude Code + Gemini"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "段階6：理解度クイズ（5形式）・間隔を空けた復習・進捗の保存を作った。課題とクイズの両方に合格するとレッスンクリアになる。PR #7 で main にマージし、Windows 版を更新した",
           "source": "Claude Code + Gemini"
         }
       ]
