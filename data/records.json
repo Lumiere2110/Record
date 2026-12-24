@@ -4280,6 +4280,11 @@
           "date": "2026-12-25",
           "summary": "総合学習環境への拡張の調査報告と設計案を作成（実装はまだ）。今の構造・問題点・優先順位・AI 連携・教材データの管理・G キーのゲームパッドとマップの設計を docs/PLATFORM_DESIGN.md に、11 科目の教材構成案を docs/CURRICULUM.md にまとめた。教材構成は Gemini、調査・設計・検算は Claude Code",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "ゲームパッド（G キー）とマップを実装（まだ公開していない）。3 つの施設の模型の場所をクリックすると、その部屋の前へテレポートできる。純C# 912・EditMode 912・PlayMode 229 のテストに合格",
+          "source": "Claude Code"
         }
       ]
     },
