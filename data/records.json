@@ -4302,16 +4302,16 @@
       "code": {
         "languages": [
           {
-            "name": "GDScript",
-            "pct": 50.5
+            "name": "Python",
+            "pct": 57.5
           },
           {
-            "name": "Python",
-            "pct": 48.5
+            "name": "GDScript",
+            "pct": 42.1
           },
           {
             "name": "GLSL",
-            "pct": 0.9
+            "pct": 0.3
           }
         ],
         "summary": "Godot 4 のクライアント（画面・エディタ）と、プレイヤーのコードを別プロセスで動かす Python ランナー、教材データ（content/）に分けている。テストは GitHub Actions で実行する。（非公開リポジトリ）",
@@ -4408,6 +4408,11 @@
           "date": "2026-12-15",
           "summary": "段階4：エラー学習を作った。18種類のエラーに意味・段階的なヒント・原因と直し方・類似問題を用意し、ヒントをすべて見るまで答えを出さない。終わらない print のループでランナーが落ちる不具合も直した。PR #5 を作成（CI 成功、マージ前）",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "設計・レビュー・実装を Google Gemini（Antigravity CLI）に任せる進め方に変えた。段階3のレッスン5本の解説と採点テスト、段階4のエラー解説・画面・サンドボックスを Gemini のレビューをもとに直し、PR #5 を main にマージして Windows 版を更新した",
+          "source": "Claude Code + Gemini"
         }
       ]
     },
