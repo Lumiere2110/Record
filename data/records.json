@@ -4804,6 +4804,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "packet-adventure",
+      "name": "PACKET ADVENTURE",
+      "type": "repo",
+      "category": "ゲーム",
+      "status": "active",
+      "private": true,
+      "purpose": "小型ロボットになって未来都市を探索し、機器の操作と通信の観察でネットワークの仕組みを学ぶ3Dアドベンチャーゲーム。",
+      "tags": [
+        "C#",
+        "Unity",
+        "ネットワーク",
+        "学習",
+        "非公開リポジトリ"
+      ],
+      "created": "2026-12-25",
+      "links": {},
+      "log": [
+        {
+          "date": "2026-12-25",
+          "summary": "8地区の都市、28件のミッション、実験・構築モード、図鑑、通信を止めて1ステップずつ見られる観察モードを作り、Windows版 1.0.0 を出した。全ミッションのテストと自動プレイでの動作確認も入れた",
+          "source": "Claude Code"
+        }
+      ],
+      "code": {
+        "languages": [
+          {
+            "name": "C#",
+            "pct": 98.4
+          },
+          {
+            "name": "USS",
+            "pct": 1.3
+          },
+          {
+            "name": "ShaderLab",
+            "pct": 0.3
+          }
+        ],
+        "summary": "ネットワークの処理（ARP・ルーティング・TCP・NAT など）を Unity に依存しない C# のシミュレーターで行い、3D側はその結果を読んで表示する。モデル・音・画面はすべてコードで作っている。（非公開リポジトリ）",
+        "basis": "ファイルサイズから集計",
+        "files": [
+          {
+            "path": "Assets/PacketAdventure/Core/NetworkSystem.cs",
+            "desc": "シミュレーター本体とスイッチの処理"
+          },
+          {
+            "path": "Assets/PacketAdventure/Core/IpLayer.cs",
+            "desc": "ルーティング・NAT・ファイアウォール"
+          },
+          {
+            "path": "Assets/PacketAdventure/Core/TcpSystem.cs",
+            "desc": "TCP の接続と再送、サーバーの応答"
+          },
+          {
+            "path": "Assets/PacketAdventure/Content/Missions.cs",
+            "desc": "28件のミッション"
+          },
+          {
+            "path": "Assets/PacketAdventure/Content/City.cs",
+            "desc": "都市のネットワーク構成と実験の一覧"
+          },
+          {
+            "path": "Assets/PacketAdventure/Runtime/ObservationSystem.cs",
+            "desc": "通信の可視化と一時停止・1ステップ"
+          },
+          {
+            "path": "Assets/PacketAdventure/Runtime/CityBuilder.cs",
+            "desc": "都市の組み立て"
+          },
+          {
+            "path": "Assets/PacketAdventure/Runtime/Workbench.cs",
+            "desc": "実験・構築モード"
+          },
+          {
+            "path": "Tests.DotNet/MissionTests.cs",
+            "desc": "全ミッションを通しで解くテスト"
+          }
+        ]
+      }
     }
   ]
 }
