@@ -4687,6 +4687,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "camvus",
+      "name": "Camvus",
+      "type": "repo",
+      "category": "ゲーム",
+      "status": "active",
+      "private": true,
+      "purpose": "3Dのノートの上に、ブロック・絵・文字・プログラム・かざりを自由に置いて創作できる世界。1ページが1つの世界になる。",
+      "tags": [
+        "JavaScript",
+        "Three.js",
+        "3D",
+        "創作",
+        "非公開リポジトリ"
+      ],
+      "created": "2026-12-25",
+      "links": {},
+      "log": [
+        {
+          "date": "2026-12-25",
+          "summary": "最初の版を作った。ブロック、お絵かき、文字、空中にもかけるペン、かざり、世界を動かすプログラム、範囲のコピー、ページの切りかえ、自動保存と書き出しが使える",
+          "source": "Claude Code"
+        }
+      ],
+      "code": {
+        "languages": [
+          {
+            "name": "JavaScript",
+            "pct": 92.7
+          },
+          {
+            "name": "CSS",
+            "pct": 6.2
+          },
+          {
+            "name": "HTML",
+            "pct": 1
+          },
+          {
+            "name": "Batchfile",
+            "pct": 0.1
+          }
+        ],
+        "summary": "Three.js だけを使い、ビルドなしで動く。世界の記録・道具・画面・プログラムの言葉をファイルごとに分けている。（非公開リポジトリ）",
+        "basis": "ファイルサイズから集計",
+        "files": [
+          {
+            "path": "js/main.js",
+            "desc": "全体のまとめ役（ページ・入力・毎コマの処理）"
+          },
+          {
+            "path": "js/voxels.js",
+            "desc": "ブロックの記録と立体化"
+          },
+          {
+            "path": "js/objects.js",
+            "desc": "かざり・キャンバス・文字などの見た目と動き"
+          },
+          {
+            "path": "js/tools.js",
+            "desc": "置く・消す・描く・つかむ・範囲と、もどす／やり直し"
+          },
+          {
+            "path": "js/lang.js",
+            "desc": "プログラムの言葉を読んで実行する"
+          },
+          {
+            "path": "js/runner.js",
+            "desc": "プログラムから使える命令"
+          },
+          {
+            "path": "js/ui.js",
+            "desc": "ふでばこ・設定・メニューなどの画面"
+          },
+          {
+            "path": "js/store.js",
+            "desc": "ブラウザへの保存とファイルの読み書き"
+          }
+        ]
+      }
     }
   ]
 }
