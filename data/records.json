@@ -4586,9 +4586,10 @@
       "category": "ゲーム",
       "status": "active",
       "private": true,
-      "purpose": "これから作るゲームのリポジトリ。ゲームエンジンは Unreal Engine を検討中で、内容は未定。",
+      "purpose": "弓だけで戦う、アニメ調の見た目のバトルロワイヤルゲーム。Unreal Engine で作る予定で、現在は設計中。",
       "tags": [
-        "ゲーム",
+        "Unreal Engine",
+        "バトルロワイヤル",
         "非公開リポジトリ"
       ],
       "created": "2026-12-25",
@@ -4597,6 +4598,11 @@
         {
           "date": "2026-12-25",
           "summary": "リポジトリを作成し、Unreal Engine 向けの .gitignore と Git LFS の設定を入れた。ゲーム本体はまだない",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "ゲームの設計書（初稿）を作った。弓の操作・矢の種類・試合の流れ・見た目の方針・開発の段階をまとめた",
           "source": "Claude Code"
         }
       ]
