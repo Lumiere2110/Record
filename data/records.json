@@ -4620,25 +4620,30 @@
           "date": "2026-12-25",
           "summary": "段階2：撃ち合えるボット7体と、影を塗り分けるアニメ調の見た目、敵の縁取りを作った",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "段階3：エリアの収縮、ケアパッケージ、地図、観戦、結果画面を作り、ボット相手に1試合を最後まで通せるようにした。見た目は Unreal Engine 付属の人型モデル・木・岩と自作の建物や草で作り直し、弓を引く動きも付けた",
+          "source": "Claude Code"
         }
       ],
       "code": {
         "languages": [
           {
             "name": "C++",
-            "pct": 95
+            "pct": 83.1
           },
           {
             "name": "Python",
-            "pct": 4
+            "pct": 16.3
           },
           {
             "name": "C#",
-            "pct": 1
+            "pct": 0.6
           }
         ],
         "summary": "Unreal Engine の C++ で、弓・HP・強化・ボット・試合の進行を部品ごとに分けている。命中や HP はサーバー側で決める。（非公開リポジトリ）",
-        "basis": "おおよその割合",
+        "basis": "ファイルサイズから集計",
         "files": [
           {
             "path": "DESIGN.md",
@@ -4663,6 +4668,22 @@
           {
             "path": "Tools/make_materials.py",
             "desc": "セル調のマテリアルを作るスクリプト"
+          },
+          {
+            "path": "Source/Bow/BowGameMode.cpp",
+            "desc": "試合の進行（マッチング・エリア・箱・順位）"
+          },
+          {
+            "path": "Source/Bow/BowArena.cpp",
+            "desc": "マップの組み立て"
+          },
+          {
+            "path": "Source/Bow/BowAnimInstance.cpp",
+            "desc": "走る・落ちる動きの混ぜ合わせと、弓を引く腕の計算"
+          },
+          {
+            "path": "Tools/make_meshes.py",
+            "desc": "建物や小物の形を作るスクリプト"
           }
         ]
       }
