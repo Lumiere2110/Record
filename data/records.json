@@ -4586,8 +4586,9 @@
       "category": "ゲーム",
       "status": "active",
       "private": true,
-      "purpose": "弓矢と異能で戦う、最大8人のバトルロワイヤルゲーム。Unreal Engine で作る予定で、現在は設計中。",
+      "purpose": "弓矢と異能で戦う、最大8人のバトルロワイヤルゲーム。Unreal Engine 5.8 で開発中。",
       "tags": [
+        "C++",
         "Unreal Engine",
         "バトルロワイヤル",
         "非公開リポジトリ"
@@ -4609,8 +4610,62 @@
           "date": "2026-12-25",
           "summary": "決まったルール（最大8人、ハート制の HP、矢を当てると強化、6フェーズのエリア、ケアパッケージ、異能）に合わせて設計書を書き直した",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "段階0〜1：Unreal Engine 5.8 のプロジェクトを作り、上空からの滑空、弓のチャージとリロード、2回当てるごとの強化、的のある練習場を作った。異能とバランスの案は Gemini に検討してもらい設計書に入れた",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "段階2：撃ち合えるボット7体と、影を塗り分けるアニメ調の見た目、敵の縁取りを作った",
+          "source": "Claude Code"
         }
-      ]
+      ],
+      "code": {
+        "languages": [
+          {
+            "name": "C++",
+            "pct": 95
+          },
+          {
+            "name": "Python",
+            "pct": 4
+          },
+          {
+            "name": "C#",
+            "pct": 1
+          }
+        ],
+        "summary": "Unreal Engine の C++ で、弓・HP・強化・ボット・試合の進行を部品ごとに分けている。命中や HP はサーバー側で決める。（非公開リポジトリ）",
+        "basis": "おおよその割合",
+        "files": [
+          {
+            "path": "DESIGN.md",
+            "desc": "ルールと設計"
+          },
+          {
+            "path": "Source/Bow/BowCharacter.cpp",
+            "desc": "移動・滑空・弓のチャージとリロード・強化"
+          },
+          {
+            "path": "Source/Bow/BowStats.cpp",
+            "desc": "強化される能力の値と上限"
+          },
+          {
+            "path": "Source/Bow/BowArrow.cpp",
+            "desc": "重力で落ちる矢と命中の処理"
+          },
+          {
+            "path": "Source/Bow/BowBotController.cpp",
+            "desc": "ボットの動きと狙い"
+          },
+          {
+            "path": "Tools/make_materials.py",
+            "desc": "セル調のマテリアルを作るスクリプト"
+          }
+        ]
+      }
     }
   ]
 }
