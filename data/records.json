@@ -1114,6 +1114,11 @@
           "date": "2026-12-25",
           "summary": "Works に Camvus を追加した",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "Works に DIGITAL WORLD を追加した",
+          "source": "Claude Code"
         }
       ]
     },
@@ -3903,6 +3908,11 @@
           "date": "2026-12-25",
           "summary": "アプリの一覧に Camvus を追加した",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "アプリの一覧に DIGITAL WORLD を追加した",
+          "source": "Claude Code"
         }
       ]
     },
@@ -4928,19 +4938,26 @@
       "type": "repo",
       "category": "ゲーム",
       "status": "active",
-      "private": true,
       "purpose": "ネットワークの世界を舞台に、2〜4チームで敵の拠点サーバー（城）を攻める3Dの対戦・戦略アクションゲーム。",
       "tags": [
         "C#",
         "Unity",
-        "対戦",
-        "非公開リポジトリ"
+        "対戦"
       ],
       "created": "2026-12-25",
+      "links": {
+        "repo": "https://github.com/Lumiere2110/Digital-World",
+        "site": "https://lumiere2110.github.io/Digital-World/"
+      },
       "log": [
         {
           "date": "2026-12-25",
           "summary": "武器10種と状態異常、6種の中立サーバー、パケット君と罠、製作・市場・拠点の設備、倒されたときのドロップのルール、CPUの味方と敵を作り、Windows版 1.0.0 を出した。CPU同士の試合を含むテスト45件と、自動プレイでの動作確認も入れた",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "1.0.1。リポジトリを公開し、ブラウザで遊べる版を GitHub Pages に出した。ブラウザで Esc を押すとメニューが開くようにし、Ctrl+W でタブが閉じないようブラウザ版の回避を C だけにした。my_web の Works とランチャーにも追加した",
           "source": "Claude Code"
         }
       ],
