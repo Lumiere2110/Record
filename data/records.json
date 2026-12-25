@@ -4578,6 +4578,28 @@
           "source": "Claude Code"
         }
       ]
+    },
+    {
+      "id": "bow",
+      "name": "bow",
+      "type": "repo",
+      "category": "ゲーム",
+      "status": "active",
+      "private": true,
+      "purpose": "これから作るゲームのリポジトリ。ゲームエンジンは Unreal Engine を検討中で、内容は未定。",
+      "tags": [
+        "ゲーム",
+        "非公開リポジトリ"
+      ],
+      "created": "2026-12-25",
+      "links": {},
+      "log": [
+        {
+          "date": "2026-12-25",
+          "summary": "リポジトリを作成し、Unreal Engine 向けの .gitignore と Git LFS の設定を入れた。ゲーム本体はまだない",
+          "source": "Claude Code"
+        }
+      ]
     }
   ]
 }
