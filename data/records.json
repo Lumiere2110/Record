@@ -4973,6 +4973,11 @@
           "date": "2026-12-26",
           "summary": "1.0.1。リポジトリを公開し、ブラウザで遊べる版を GitHub Pages に出した。ブラウザで Esc を押すとメニューが開くようにし、Ctrl+W でタブが閉じないようブラウザ版の回避を C だけにした。my_web の Works とランチャーにも追加した",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "1.1.0 のソース。タイトル画面を「オフライン・オンライン・トレーニング・遊び方・設定」に作り直し、ランダムマッチと部屋IDの対戦、18課題のチュートリアル、試合中にルールを変えられる練習を作った。手元のサーバーで、Windows版どうしと Chrome・Firefox の対戦を確認した。中継サーバーの公開と 1.1.0 の配布はまだ",
+          "source": "Claude Code"
         }
       ],
       "code": {
@@ -5028,6 +5033,18 @@
           {
             "path": "Tests.DotNet/RuleTests.cs",
             "desc": "ルールのテストと試合の統計"
+          },
+          {
+            "path": "Assets/DigitalWorld/Core/Net.cs",
+            "desc": "オンライン対戦の同期とホストの引き継ぎ"
+          },
+          {
+            "path": "Assets/DigitalWorld/Core/Lesson.cs",
+            "desc": "チュートリアルの課題"
+          },
+          {
+            "path": "Server/lobby.js",
+            "desc": "マッチング・部屋・中継のサーバー"
           }
         ]
       }
