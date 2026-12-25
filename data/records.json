@@ -4878,6 +4878,11 @@
           "date": "2026-12-25",
           "summary": "1.0.1。リポジトリを公開し、ブラウザで遊べる版を GitHub Pages に出した。住民がカメラの邪魔をする問題と、ブラウザで Esc を押してもメニューが開かない問題を直した。ランチャーと my_web の Works にも追加した",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-26",
+          "summary": "1.0.2。28件すべてのミッションで、目標ごとに目的・やること・手順を表示し、宛先のIPアドレスがどの機器かも分かるようにした。説明文を見直し、文字の重なりを直した。Gemini に調査とテストを任せ、通信処理と操作の不具合修正とテスト14件を取り込んだ",
+          "source": "Claude Code"
         }
       ],
       "code": {
@@ -4933,6 +4938,10 @@
           {
             "path": "Tests.DotNet/MissionTests.cs",
             "desc": "全ミッションを通しで解くテスト"
+          },
+          {
+            "path": "Assets/PacketAdventure/Content/Destination.cs",
+            "desc": "宛先のIPアドレスから機器名と場所を調べる"
           }
         ]
       }
