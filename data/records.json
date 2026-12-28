@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "items": [
     {
       "id": "record",
@@ -1118,6 +1118,11 @@
         {
           "date": "2026-12-26",
           "summary": "Works に DIGITAL WORLD を追加した",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Works の Game Creator のリンク先を、公開したリポジトリにした",
           "source": "Claude Code"
         }
       ]
@@ -4419,7 +4424,6 @@
       "type": "repo",
       "category": "ゲーム",
       "status": "active",
-      "private": true,
       "purpose": "プログラミングを学びながら、自分の書いたコードでゲームやウェブサイトを作る学習ゲーム。Godot と Python で開発中。",
       "tags": [
         "Python",
@@ -4428,7 +4432,9 @@
         "非公開リポジトリ"
       ],
       "created": "2026-12-14",
-      "links": {},
+      "links": {
+        "repo": "https://github.com/Lumiere2110/Game-Creator"
+      },
       "code": {
         "languages": [
           {
@@ -4564,6 +4570,16 @@
         {
           "date": "2026-12-25",
           "summary": "段階6：理解度クイズ（5形式）・間隔を空けた復習・進捗の保存を作った。課題とクイズの両方に合格するとレッスンクリアになる。PR #7 で main にマージし、Windows 版を更新した",
+          "source": "Claude Code + Gemini"
+        },
+        {
+          "date": "2026-12-27",
+          "summary": "ソースを公開する準備として MIT License を追加した（PR #10）",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "リポジトリを公開した。ブラウザ版の段階 W1：ブラウザの中の Python（Pyodide 3.13）で同じ採点とゲームの実行が動くようにし、教材の 509 件の実行がパソコン版と同じ結果になることを CI で確かめた（PR #11）",
           "source": "Claude Code + Gemini"
         }
       ]
