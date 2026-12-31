@@ -4435,6 +4435,16 @@
           "date": "2026-12-31",
           "summary": "進捗の消失、1行の数式の誤表示、未選択の答え合わせが誤答になる不具合、Windows での改行の問題を修正し、回帰テストを追加（PR 7、main へマージ済み）。",
           "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "統合ブランチ（PR 11）を Unity で検証。コンパイルできない不具合を見つけて修正案を作り、入れた版で EditMode 1447・PlayMode 402 件と Windows・WebGL のビルドが合格。asmdef の区切りで確かめる検査（tools/qa/asmdef-check.mjs）と検証報告を追加",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "LAB の Mesh が残る問題と、回路・コンデンサ・Web 版の設定の読めない文字を直した修正案を Draft PR にした（未マージ）",
+          "source": "Claude Code"
         }
       ]
     },
