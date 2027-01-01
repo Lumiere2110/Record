@@ -5324,7 +5324,7 @@
             "pct": 100
           }
         ],
-        "summary": "外部の依存がない ES Modules。ゲームの進行、画面、仮想システムを分けている。Claude Code は src/virtual と test/virtual を担当（PR #4 で確認待ち）。",
+        "summary": "外部の依存がない ES Modules。ゲームの進行、画面、仮想システムを分けている。Claude Code は src/virtual と test/virtual を担当（PR #4 と PR #7 で確認待ち）。",
         "files": [
           {
             "path": "src/core/game.mjs",
@@ -5341,6 +5341,10 @@
           {
             "path": "src/virtual/training/",
             "desc": "研修・業務の教材と評価"
+          },
+          {
+            "path": "src/virtual/browser/",
+            "desc": "ブラウザーで SQL を動かす Worker と窓口（PR #7）"
           }
         ]
       },
@@ -5348,6 +5352,11 @@
         {
           "date": "2027-01-02",
           "summary": "仮想ファイル・ターミナル・Git・データベースと、共通研修4件（CT-01・02・06・08）、DB 業務3件（DBE-01・05・07）を src/virtual に実装し、PR #4 を作成。本物の Git と1,800回の操作を比べて違いがないことを確認",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-02",
+          "summary": "ブラウザーで自由な SQL を時間・メモリの制限つきで動かす環境と、DB エンジニアの業務 12 件、共通研修の進行を作り、PR #7 を出した。ゲームへの接続は Codex 向けの差分案で、Firefox と Chrome の通し操作を確認した。",
           "source": "Claude Code"
         }
       ]
