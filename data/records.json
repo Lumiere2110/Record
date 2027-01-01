@@ -892,7 +892,7 @@
           },
           {
             "path": "games/tetris/ など4つ",
-            "desc": "テトリス・ぷよぷよ・スピード・ルドーのルール（rules.js）・CPU（cpu.js）・画面（view-dom.js）。スピードは時計（session.js）、ルドーは盤の形（board.js）、この2本はメニューとオンライン（game.js）も"
+            "desc": "テトリス・ぷよぷよ・スピード・ルドーのルール（rules.js）・CPU（cpu.js）・画面（view-dom.js）。スピードは時計（session.js）、ルドーは盤の形（board.js）・進行の見せ方（view.js）・3Dの盤（view-3d.js、Three.js）、この2本はメニューとオンライン（game.js）も"
           },
           {
             "path": "tests/",
@@ -1014,6 +1014,11 @@
         {
           "date": "2027-01-01",
           "summary": "ルドー・スピード・ぷよぷよ・テトリスを、ルールと画面を分けた作りに載せ替えた（遊び方は同じ）。スピードは相手に山札の中身を送らないようにし、ぷよぷよのCPUがふさがれて動けなくなる不具合を修正",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "ルドーに3D表示を追加（ボタンで2Dと切り替え）。立体の盤・コマ・さいころを固定カメラで見せ、3Dの盤の上のさいころとコマを押して遊べる",
           "source": "Claude Code"
         }
       ]
