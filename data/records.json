@@ -4460,6 +4460,11 @@
           "date": "2026-12-31",
           "summary": "LAB の Mesh が残る問題と、回路・コンデンサ・Web 版の設定の読めない文字を直した修正案を Draft PR にした（未マージ）",
           "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "バブルソートのガイド授業を完成（PR 14）。クーロンの授業（PR 13）と合わせて開発用の統合ブランチへ取り込み、共通基盤の不具合 6 件を再現テスト付きで修正。純 C# 1484・EditMode 1484・PlayMode 460 件がすべて合格、Windows・WebGL ビルド成功（main へのマージと公開はまだ）",
+          "source": "Claude Code"
         }
       ]
     },
