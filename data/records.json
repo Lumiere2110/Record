@@ -873,6 +873,14 @@
           {
             "path": "games/",
             "desc": "ゲーム本体（tetris.html・shogi.html・uno.html・yabu.html など1本1ファイル）"
+          },
+          {
+            "path": "games/othello/",
+            "desc": "オセロのルール（rules.js）と CPU（cpu.js）。画面から分離した形で、othello.html への組み込みはこれから"
+          },
+          {
+            "path": "tests/",
+            "desc": "オセロのテスト（npm test）。old/ は比較用に残した分離前のコード"
           }
         ]
       },
@@ -955,6 +963,11 @@
         {
           "date": "2026-12-07",
           "summary": "画面左下に小さくリポジトリ名を表示するようにした",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "将来の3D・2.5D表示に向けて、オセロのルールとCPUを画面から切り離したファイルを追加（ゲーム画面ではまだ使っておらず、遊び方や見た目は変わらない）。300対局で旧版と同じ結果になることを確かめるテストも追加",
           "source": "Claude Code"
         }
       ]
