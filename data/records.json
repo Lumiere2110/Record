@@ -880,7 +880,7 @@
           },
           {
             "path": "games/core/",
-            "desc": "ゲーム共通の進行役（session.js）、2人用の通信（net.js）と再接続（resumable-link.js）、盤ゲームのメニューと組み立て（duel.js）、3人以上の部屋の通信（room.js）、手札ゲームのメニューと組み立て（card-table.js）、落ちものパズルの時計（falling-session.js）とメニュー（falling-duel.js）、お知らせの表示（overlay.js）"
+            "desc": "ゲーム共通の進行役（session.js）、2人用の通信（net.js）と再接続（resumable-link.js）、盤ゲームのメニューと組み立て（duel.js）、3人以上の部屋の通信（room.js）、手札ゲームのメニューと組み立て（card-table.js）、落ちものパズルの時計（falling-session.js）・メニュー（falling-duel.js）・画面の操作ボタン（touch-pad.js）・スマホの並び（falling-touch.css）、お知らせの表示（overlay.js）"
           },
           {
             "path": "games/gomoku/ など5つ",
@@ -1024,6 +1024,11 @@
         {
           "date": "2027-01-01",
           "summary": "スマホの幅で、上のボタンがつぶれたり画面の外に出たりするのを全ゲーム共通で修正",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "テトリスとぷよぷよをスマホで遊べるようにした：画面の操作ボタンと、狭い画面に合わせた盤の並びを追加。開始メニューのボタンが隠れる不具合も修正",
           "source": "Claude Code"
         }
       ]
