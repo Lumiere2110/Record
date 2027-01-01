@@ -5291,6 +5291,56 @@
           }
         ]
       }
+    },
+    {
+      "id": "it-career-simulator",
+      "name": "IT Career Simulator",
+      "type": "repo",
+      "category": "学習・クイズ",
+      "status": "active",
+      "purpose": "IT の職種ごとの研修と実務を体験できるブラウザーゲーム。Codex が統合し、複数の AI で分担して開発する。",
+      "tags": [
+        "JavaScript",
+        "共同開発"
+      ],
+      "created": "2027-01-02",
+      "links": {
+        "repo": "https://github.com/Lumiere2110/it-career-simulator"
+      },
+      "code": {
+        "languages": [
+          {
+            "name": "JavaScript",
+            "pct": 100
+          }
+        ],
+        "summary": "外部の依存がない ES Modules。ゲームの進行、画面、仮想システムを分けている。Claude Code は src/virtual と test/virtual を担当（PR #4 で確認待ち）。",
+        "files": [
+          {
+            "path": "src/core/game.mjs",
+            "desc": "進行・提出・保存（Codex 担当）"
+          },
+          {
+            "path": "src/virtual/runtime.mjs",
+            "desc": "仮想端末と Git の入口"
+          },
+          {
+            "path": "src/virtual/db/database.mjs",
+            "desc": "仮想データベース"
+          },
+          {
+            "path": "src/virtual/training/",
+            "desc": "研修・業務の教材と評価"
+          }
+        ]
+      },
+      "log": [
+        {
+          "date": "2027-01-02",
+          "summary": "仮想ファイル・ターミナル・Git・データベースと、共通研修4件（CT-01・02・06・08）、DB 業務3件（DBE-01・05・07）を src/virtual に実装し、PR #4 を作成。本物の Git と1,800回の操作を比べて違いがないことを確認",
+          "source": "Claude Code"
+        }
+      ]
     }
   ]
 }
