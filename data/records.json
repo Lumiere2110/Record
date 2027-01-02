@@ -5464,6 +5464,16 @@
           "date": "2027-01-03",
           "summary": "ゲーム本体の画面で、新規ゲームから通常の進行で CT-01〜08 を順番に合格まで進めるブラウザー確認に広げた。Chrome と Firefox で成功し、PR #42 に反映した。",
           "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-03",
+          "summary": "Codex の途中作業を引き継ぎ、プログラマー業務 PG-01〜15 を次期指定の内容に改訂。以前のセーブは元の教材のまま続く。PR #44 を作成。",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-03",
+          "summary": "未統合の6本と PR #44 を依存順に取り込み、仮想PC に自主練習（仮想 Linux・Git・DB）を追加。新規ゲームから DBE-15 までを Chrome と Firefox で確認し、引き継ぎ資料と統合用の PR #45 を作成。main への統合はまだ。",
+          "source": "Claude Code"
         }
       ]
     }
