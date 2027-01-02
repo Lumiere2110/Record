@@ -316,7 +316,7 @@
         },
         {
           "date": "2027-01-02",
-          "summary": "問題ごとの学習記録（回答履歴・正答率・誤答回数・定着度）、間隔反復による復習日の管理、復習期限・苦手・未学習を優先する「おすすめ」出題、苦手分析との連携、学習データのバックアップ（書き出し・読み込み）を js/learning.js にまとめて追加。自動テスト25件と Antigravity 向けのインターフェース文書（docs/LEARNING_API.md）付き。ブランチ feature/spaced-repetition から PR #2 を作成（未マージ）",
+          "summary": "問題ごとの学習記録（回答履歴・正答率・誤答回数・定着度）、間隔反復による復習日の管理、復習期限・苦手・未学習を優先する「おすすめ」出題、苦手分析との連携、学習データのバックアップ（書き出し・読み込み）を js/learning.js にまとめて追加。自動テスト25件と Antigravity 向けのインターフェース文書（docs/LEARNING_API.md）付き。ブランチ feature/spaced-repetition から PR #2 を作成し、main にマージ",
           "source": "Claude Code"
         }
       ]
