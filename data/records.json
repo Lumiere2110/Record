@@ -5409,6 +5409,11 @@
           "date": "2027-01-02",
           "summary": "公開版を最新の main（af7e1ba）から作り直し、Chrome と Firefox で起動・3Dオフィス・PC画面・再読み込みを確認した。",
           "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-02",
+          "summary": "Firefox でも1時間操作を続け、失敗0件、メモリは740〜884 MB の間で頭打ちになることを確かめ、PR #33 に反映した。",
+          "source": "Claude Code"
         }
       ]
     }
