@@ -5479,6 +5479,11 @@
           "date": "2027-01-03",
           "summary": "統合用の PR #45 を main に統合。取り直した main で、テスト401件と、Chrome・Firefox のゲーム画面の通し確認に合格。公開版はまだ更新していない。",
           "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-03",
+          "summary": "My web の公開版を、統合後の main（2e23a90）に更新。プログラマー業務の改訂と自主練習（仮想 Linux・Git・DB の調査）が遊べる。",
+          "source": "Claude Code"
         }
       ]
     }
