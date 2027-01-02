@@ -1243,6 +1243,11 @@
           "date": "2026-12-28",
           "summary": "Works の Game Creator のリンク先を、公開したリポジトリにした",
           "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-02",
+          "summary": "Works に IT Career Simulator を追加。ゲームの公開版と、それを main から作り直すスクリプトを置いた。",
+          "source": "Claude Code"
         }
       ]
     },
@@ -5325,7 +5330,8 @@
       ],
       "created": "2027-01-02",
       "links": {
-        "repo": "https://github.com/Lumiere2110/it-career-simulator"
+        "repo": "https://github.com/Lumiere2110/it-career-simulator",
+        "site": "https://lumiere2110.github.io/my_web/it-career-simulator/"
       },
       "code": {
         "languages": [
@@ -5367,6 +5373,11 @@
         {
           "date": "2027-01-02",
           "summary": "ブラウザーで自由な SQL を時間・メモリの制限つきで動かす環境と、DB エンジニアの業務 12 件、共通研修の進行を作り、PR #7 を出した。ゲームへの接続は Codex 向けの差分案で、Firefox と Chrome の通し操作を確認した。",
+          "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-02",
+          "summary": "試験版 0.8.1 を My web 内で公開し、インストールなしでブラウザーから遊べるようにした。",
           "source": "Claude Code"
         }
       ]
