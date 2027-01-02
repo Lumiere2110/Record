@@ -5474,6 +5474,11 @@
           "date": "2027-01-03",
           "summary": "未統合の6本と PR #44 を依存順に取り込み、仮想PC に自主練習（仮想 Linux・Git・DB）を追加。新規ゲームから DBE-15 までを Chrome と Firefox で確認し、引き継ぎ資料と統合用の PR #45 を作成。main への統合はまだ。",
           "source": "Claude Code"
+        },
+        {
+          "date": "2027-01-03",
+          "summary": "統合用の PR #45 を main に統合。取り直した main で、テスト401件と、Chrome・Firefox のゲーム画面の通し確認に合格。公開版はまだ更新していない。",
+          "source": "Claude Code"
         }
       ]
     }
